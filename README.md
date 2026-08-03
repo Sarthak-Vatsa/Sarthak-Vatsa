@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Sarthak 👋
 
-<!--
-**Sarthak-Vatsa/Sarthak-Vatsa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineer passionate about building scalable backend systems, AI-powered applications, and Android apps.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java
+* Spring Boot
+* PostgreSQL
+* Python
+* React
+* Kotlin
+* Jetpack Compose
+* AI Agents
+* Git
+* Docker
+
+## Currently
+
+* 🌱 Deepening my expertise in Java & Spring Boot
+* 🤖 Exploring AI Agents and intelligent application development
+* 💼 Looking for Software Engineering opportunities
+
+## Projects
+
+* 🚀 GeoRescue AI
+* 🏠 Hostel Management System
+* ⚖️ LegalEase
+
+## Connect
+
+* LinkedIn: *(https://www.linkedin.com/in/sarthak-vatsa-303826256/)*
